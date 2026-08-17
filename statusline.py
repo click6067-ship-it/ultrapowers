@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """statusline.py — Claude Code 상태줄 (observability).
 stdin JSON(model·context_window·workspace·cost)을 받아 한 줄 출력.
-무채색(daltonized 배려) — 색 대신 텍스트·기호·구분자만. python3 전용(jq 불필요).
+무채색(색 절제) — 색 대신 텍스트·기호·구분자만. python3 전용(jq 불필요).
 """
 import json
 import os

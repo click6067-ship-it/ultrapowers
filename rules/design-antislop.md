@@ -20,7 +20,7 @@ paths:
 
 ## 강제 순서 (디자인 작업 = UI 신규/개편이 목적인 작업)
 1. **레퍼런스 먼저** — 실제 사이트/작품 2-3개 수집(스크린샷: vcheck.mjs 활용 가능), 각각 "왜 통하는지" 1줄. 사용자가 안 줬으면 물어서 받거나 제안해 승인받는다. **레퍼런스 없이 코드 금지.**
-2. **토큰 고정** — 레퍼런스에서 색(4-6개, daltonized 절제 규율 준수)·타이포 3종(과사용 폰트 금지: Inter/Roboto/Arial/Space Grotesk)·spacing 리듬·radius를 뽑아 **스펙 파일(design-tokens)로 고정**. 시그니처 요소 1개 지정.
+2. **토큰 고정** — 레퍼런스에서 색(4-6개, 색 절제 규율 준수)·타이포 3종(과사용 폰트 금지: Inter/Roboto/Arial/Space Grotesk)·spacing 리듬·radius를 뽑아 **스펙 파일(design-tokens)로 고정**. 시그니처 요소 1개 지정.
 3. **발산 후 통합 금지** — 방향이 갈리면 2-3개 옵션을 *따로* 만들고 사용자가 고른다(중간 머지 = 평균 회귀 = slop).
 4. **코드 → 결정론 채점** — 구현 후 `node ~/.claude/tools/headless/sloplint.mjs <url>` (11규칙, LLM-free). 신호 = 의도적 선택(레퍼런스 근거)인지 기본값 수렴인지 판정. 기본값 수렴이면 재작업.
 5. 스크린샷 시각 리뷰(vcheck)는 병행 — 단 sloplint 결과가 우선(LLM 시각판정은 같은 prior로 수렴 위험).
